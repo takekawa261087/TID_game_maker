@@ -32,8 +32,125 @@ Transform:
   - {fileID: 5116043257834553850}
   - {fileID: 3188677334225923070}
   - {fileID: 1939098657446506369}
+  - {fileID: 8066633350208243653}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6906622970873744444
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8066633350208243653}
+  - component: {fileID: 1814985892406642043}
+  - component: {fileID: 8192624689422608419}
+  - component: {fileID: 4542237027544062853}
+  - component: {fileID: 2402073102509651195}
+  m_Layer: 0
+  m_Name: Fragments
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8066633350208243653
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6906622970873744444}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4149351690374596663}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1814985892406642043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6906622970873744444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a97debda40c6a5343ad9f72695b7e281, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Otutarou.KeyStains
+  stainPrefab: {fileID: 8641277263242826916, guid: de72d564f90d9464f82af72216ce5def, type: 3}
+  opacityPerBreak: 0.45
+  maxOpacity: 0.85
+--- !u!114 &8192624689422608419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6906622970873744444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37087370cf829e342a5267223ceb177c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Otutarou.FragmentSpawner
+  fragmentPrefabs:
+  - {fileID: 3784690629835210260, guid: 474446038edfaa74fa8a72131d9628f5, type: 3}
+  - {fileID: 955626120494948506, guid: 29ec08c564b8eff41b24a4ce7c6df25b, type: 3}
+  - {fileID: 6951940850629647111, guid: 03492c75055050c44b9506be7f00faff, type: 3}
+  - {fileID: 9162795512621224007, guid: be2123fa98721b84a822edc5c994ab1f, type: 3}
+  - {fileID: 3784690629835210260, guid: 7ed7d7bf0af3d864ea2f0a33ce878481, type: 3}
+  - {fileID: 955626120494948506, guid: 7c9e79759b0d0a84baf3ebb75492066f, type: 3}
+  - {fileID: 6951940850629647111, guid: 6a9e31eb3c7560548a947f162d6dbeaf, type: 3}
+  - {fileID: 9162795512621224007, guid: 8b37a5315c79cd24d93b9f5d5678c45c, type: 3}
+  stains: {fileID: 1814985892406642043}
+  countPerBreak: 8
+  maxCount: 80
+  shrinkTime: 0.4
+  launchSpeed: {x: 1.8, y: 3.6}
+  upward: 0.8
+  spreadSpeed: 1.3
+  spinSpeed: 12
+  sizeRange: {x: 0.5, y: 3}
+  smallBias: 2.5
+  gravityScale: 2.5
+  maxSpeed: 5
+  stickiness: 20
+--- !u!114 &4542237027544062853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6906622970873744444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9485bfddf4a74e74f8f15acafda036ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Otutarou.MovingColliders
+  roots:
+  - {fileID: 8587267539252873095}
+  - {fileID: 3188677334225923070}
+  - {fileID: 1939098657446506369}
+  maxPushSpeed: 3
+--- !u!114 &2402073102509651195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6906622970873744444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cfe8a3a6d0c5f04bb67ab38eaff45c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Otutarou.FragmentTester
+  breakOnKeyPress: 0
+  keyboard: {fileID: 6860735426740775308}
+  spawner: {fileID: 8192624689422608419}
 --- !u!1001 &3941796906994627170
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -173,6 +290,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81651c3300130b44ba8091c0bc62aa45, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Otutarou.VirtualKeyboard
+--- !u!4 &8587267539252873095 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5503794962543066784, guid: 8a866764850b106438168b1318d54dbd, type: 3}
+  m_PrefabInstance: {fileID: 4273197033661118759}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &5920022546212579520
 PrefabInstance:
   m_ObjectHideFlags: 0
